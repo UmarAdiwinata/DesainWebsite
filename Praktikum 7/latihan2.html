@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jam Digital jQuery</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <h1>Jam Digital</h1>
+        <div id="jam">00:00:00</div>
+        <button id="start">START/STOP</button>
+    </center>
+
+    <script>
+        $(document).ready(function(){
+            let interval;
+            let berjalan = false;
+
+            function updateJam(){
+                const waktu = new Date();
+                let jam = waktu.getHours().toString().padStart(2, "0");
+                let menit = waktu.getMinutes().toString().padStart(2, "0");
+                let detik = waktu.getSeconds().toString().padStart(2, "0");
+                $("#jam").text(`${jam}:${menit}:${detik}`);
+            }
+
+            $("#start").click(function(){
+                if(!berjalan){
+                    interval = setInterval(updateJam, 1000);
+                    berjalan = true;
+                    $(this).text("STOP");
+                } else {
+                    clearInterval(interval);
+                    berjalan = false;
+                    $(this).text("START");
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+*,html {
+    margin: 0%;
+    padding: 0%;
+    
+}
+
+body {
+    /* Background gradasi klasik */
+    background: linear-gradient(135deg, #f5e6ca 0%, #cbb67c 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #7c5c21;
+    text-shadow: 1px 1px 4px #fff2d6;
+}
+
+body {
+    background: url('lawang-sewu.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* transparan hitam */
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+p {
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #f0e6d2;
+    text-align: justify;
+    text-shadow: 1px 1px 3px #000000;
+}

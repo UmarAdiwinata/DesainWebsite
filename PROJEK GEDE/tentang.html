@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Pusat Harmoni</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                PUSAT HARMONI
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">BERANDA</a></li>
+                <li><a href="musik.html">MUSIK</a></li>
+                <li><a href="berita.html">BERITA</a></li>
+                <li><a href="tentang.html" class="active">TENTANG</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ℹ️ Tentang Pusat Harmoni ℹ️</h1>
+            <p>Platform Musik dan Hiburan untuk Anda</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section">
+        <div class="about-content">
+            <h2>Tujuan Website</h2>
+            <p>
+                Website Pusat Harmoni dirancang sebagai platform musik dan hiburan yang informatif 
+                sekaligus edukatif. Kami bertujuan untuk memberikan pengalaman yang menyenangkan 
+                bagi pecinta musik dari berbagai kalangan.
+            </p>
+            
+            <ul class="about-list">
+                <li><strong>Memberikan rekomendasi playlist musik berdasarkan genre</strong> - 
+                Supaya pengunjung mudah menemukan lagu sesuai selera mereka.</li>
+                
+                <li><strong>Menyediakan artikel seputar sejarah musik</strong> - 
+                Menambah wawasan tentang perkembangan musik dunia dan Indonesia.</li>
+                
+                <li><strong>Menjadi media hiburan sekaligus edukasi</strong> - 
+                Tidak hanya mendengarkan musik, tapi juga belajar tentang asal-usulnya.</li>
+                
+                <li><strong>Menyajikan informasi dengan tampilan sederhana dan menarik</strong> - 
+                Memudahkan pengguna untuk menjelajah isi website dengan nyaman.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="section" style="background: rgba(102, 126, 234, 0.05);">
+        <div class="section-header">
+            <h2 class="section-title">Target Audiens</h2>
+        </div>
+        <div class="genre-grid">
+            <div class="genre-card">
+                <div class="genre-icon">🎓</div>
+                <h3>Pelajar & Mahasiswa</h3>
+                <p>Mencari referensi musik sekaligus wawasan sejarah untuk pembelajaran</p>
+            </div>
+            <div class="genre-card">
+                <div class="genre-icon">🎵</div>
+                <h3>Pecinta Musik</h3>
+                <p>Ingin menemukan playlist sesuai genre favorit dengan tampilan menarik</p>
+            </div>
+            <div class="genre-card">
+                <div class="genre-icon">👥</div>
+                <h3>Masyarakat Umum</h3>
+                <p>Mencari hiburan musik ringan yang dikemas dengan edukasi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2 class="section-title">Tim Pengembang</h2>
+            <p class="section-subtitle">Mahasiswa S1 Pendidikan Teknik Informatika dan Komputer - Semester 3</p>
+        </div>
+        <div class="team-grid">
+            {% for member in team %}
+            <div class="team-card">
+                <div class="team-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3>{{ member.name }}</h3>
+                <p>{{ member.nim }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section

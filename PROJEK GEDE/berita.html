@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita - Pusat Harmoni</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                PUSAT HARMONI
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">BERANDA</a></li>
+                <li><a href="musik.html">MUSIK</a></li>
+                <li><a href="berita.html" class="active">BERITA</a></li>
+                <li><a href="tentang.html">TENTANG</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>📚 Artikel Sejarah Musik 📚</h1>
+            <p>Pelajari lebih lanjut tentang perkembangan musik dunia dan Indonesia</p>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2 class="section-title">Semua Artikel</h2>
+            <p class="section-subtitle">Baca artikel menarik seputar sejarah dan perkembangan musik</p>
+        </div>
+        <div class="article-grid">
+            {% for article in articles %}
+            <div class="article-card">
+                <img src="{{ article.image }}" alt="{{ article.title }}" class="article-image">
+                <div class="article-content">
+                    <span class="article-category">{{ article.category }}</span>
+                    <h3>{{ article.title }}</h3>
+                    <div class="article-meta">
+                        <i class="fas fa-calendar"></i> {{ article.date }} | 
+                        <i class="fas fa-user"></i> {{ article.author }}
+                    </div>
+                    <p>{{ article.excerpt }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pusat Harmoni</h3>
+                <p>Platform musik dan hiburan terbaik untuk Anda.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="/">Beranda</a></li>
+                    <li><a href="/musik">Musik</a></li>
+                    <li><a href="/berita">Berita</a></li>
+                    <li><a href="/tentang">Tentang</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kategori Artikel</h3>
+                <ul>
+                    <li><a href="#">Sejarah Musik Dunia</a></li>
+                    <li><a href="#">Sejarah Musik Indonesia</a></li>
+                    <li><a href="#">Tokoh Legendaris</a></li>
+                    <li><a href="#">Perkembangan Musik</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@pusatharmoni.com</li>
+                    <li><i class="fas fa-phone"></i> +62 123 456 789</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pusat Harmoni. Website Musik dan Hiburan.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

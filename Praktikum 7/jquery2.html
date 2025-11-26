@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Accordion</title>
+
+        <link rel="stylesheet" type="text/css" href="bahan/jquery-ui.min.css">
+        <script type="text/javascript" src="asset/jquery/jquery-3.5.1.min.js"></script>
+        <script type="text/javascript" src="asset/jquery-ui/jquery-ui.min.js"></script>
+    </head>
+    <body>
+
+    <style>
+        /* show the default jQuery UI arrow only when hovering the header */
+        #accordion .ui-accordion-header .ui-icon { visibility: hidden; }
+        #accordion .ui-accordion-header:hover .ui-icon { visibility: visible; }
+    </style>
+
+    <div id="accordion">
+        <h3>Section 1</h3>
+        <div>
+            <p>
+                LOREMIPSUM DOLOR SIT AMENNKJNDHFGBHNJUHYGVBNJ
+            </p>
+        </div>
+        <h3>Accordion 2</h3>
+        <div>
+            <p>
+                LOREMIPSUM DOLOR SIT AMENNKJNDHFGBHNJUHYGVBNJ
+            </p>
+        </div>
+        <h3>Accordion 3</h3>
+        <div>
+            <p>
+                LOREMIPSUM DOLOR SIT AMENNKJNDHFGBHNJUHYGVBNJ
+            </p>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        $(document).ready(function(){
+            // initialize accordion collapsed (active: false) and allow toggling only on click
+            $("#accordion").accordion({
+                active: false,
+                collapsible: true,
+                heightStyle: "content",
+                // disable activation by focus/hover, jQuery UI accordion activates on click by default
+                activate: function(event, ui) {
+                    // nothing extra needed; this callback is here if you want to hook behavior
+                }
+            });
+        });
+    </script>
+</body>
+</html>

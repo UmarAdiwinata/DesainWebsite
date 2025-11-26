@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musik - Pusat Harmoni</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                PUSAT HARMONI
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">BERANDA</a></li>
+                <li><a href="musik.html" class="active">MUSIK</a></li>
+                <li><a href="berita.html">BERITA</a></li>
+                <li><a href="tentang.html">TENTANG</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🎵 Playlist Musik 🎵</h1>
+            <p>Temukan lagu favorit Anda berdasarkan genre</p>
+        </div>
+    </section>
+
+    <!-- Pop Genre -->
+    <section class="section" id="pop">
+        <div class="section-header">
+            <h2 class="section-title">🎤 Pop</h2>
+            <p class="section-subtitle">Musik populer modern yang catchy dan energik</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['pop'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Rock Genre -->
+    <section class="section" id="rock" style="background: rgba(102, 126, 234, 0.05);">
+        <div class="section-header">
+            <h2 class="section-title">🎸 Rock</h2>
+            <p class="section-subtitle">Lagu rock legendaris sepanjang masa</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['rock'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Jazz Genre -->
+    <section class="section" id="jazz">
+        <div class="section-header">
+            <h2 class="section-title">🎷 Jazz</h2>
+            <p class="section-subtitle">Musik jazz yang smooth dan sophisticated</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['jazz'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Dangdut Genre -->
+    <section class="section" id="dangdut" style="background: rgba(102, 126, 234, 0.05);">
+        <div class="section-header">
+            <h2 class="section-title">🪘 Dangdut</h2>
+            <p class="section-subtitle">Musik rakyat Indonesia yang penuh semangat</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['dangdut'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Indie Genre -->
+    <section class="section" id="indie">
+        <div class="section-header">
+            <h2 class="section-title">🎹 Indie</h2>
+            <p class="section-subtitle">Karya musisi independen Indonesia</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['indie'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- K-Pop Genre -->
+    <section class="section" id="kpop" style="background: rgba(102, 126, 234, 0.05);">
+        <div class="section-header">
+            <h2 class="section-title">💜 K-Pop</h2>
+            <p class="section-subtitle">Korean Pop Music yang fenomenal</p>
+        </div>
+        <div class="song-list">
+            {% for song in playlists['kpop'] %}
+            <div class="song-item">
+                <div class="song-info">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="song-details">
+                        <h4>{{ song.title }}</h4>
+                        <p>{{ song.artist }}</p>
+                    </div>
+                </div>
+                <div class="song-duration">{{ song.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pusat Harmoni</h3>
+                <p>Platform musik dan hiburan terbaik untuk Anda.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="/">Beranda</a></li>
+                    <li><a href="/musik">Musik</a></li>
+                    <li><a href="/berita">Berita</a></li>
+                    <li><a href="/tentang">Tentang</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Genre</h3>
+                <ul>
+                    <li><a href="#pop">Pop</a></li>
+                    <li><a href="#rock">Rock</a></li>
+                    <li><a href="#jazz">Jazz</a></li>
+                    <li><a href="#dangdut">Dangdut</a></li>
+                    <li><a href="#indie">Indie</a></li>
+                    <li><a href="#kpop">K-Pop</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@pusatharmoni.com</li>
+                    <li><i class="fas fa-phone"></i> +62 123 456 789</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pusat Harmoni. Website Musik dan Hiburan.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
